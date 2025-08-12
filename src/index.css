@@ -1,0 +1,136 @@
+body {
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #334e68;
+}
+
+.app-container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  max-width: 90vw;
+}
+
+h1 {
+  margin-bottom: 24px;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #1c3d5a;
+  text-align: center;
+}
+
+.category-select {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 2px solid #bcccdc;
+  border-radius: 8px;
+  background-color: #f9fbfc;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease;
+}
+
+.category-select:focus {
+  outline: none;
+  border-color: #4a90e2;
+  background-color: white;
+}
+
+.new-todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.new-todo-input {
+  flex-grow: 1;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #bcccdc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.new-todo-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  background-color: white;
+}
+
+.add-button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #357abd;
+}
+
+.todo-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.todo-item {
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(74, 144, 226, 0.1);
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.todo-item:hover {
+  background-color: #f0f4f8;
+}
+
+.todo-item.completed {
+  text-decoration: line-through;
+  color: #7b8ca1;
+  background-color: #d6e4ff;
+}
+
+.no-todos {
+  color: #9ca3af;
+  font-style: italic;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Это файл с глобальными стилями. */
+
+/* body — задаём градиентный фон, убираем отступы, задаём шрифт, центрируем содержимое по горизонтали, добавляем отступы сверху/снизу, цвет текста — синий оттенок. */
+
+/* .app-container — главный контейнер приложения с белым фоном, внутренними отступами, скруглениями и тенями для "карточного" эффекта. */
+
+/* h1 — заголовок с отступом снизу, жирным шрифтом и цветом. */
+
+/* .category-select — стиль для селекта с категориями: границы, фон, отступы, анимация при фокусе. */
+
+/* .new-todo-form — форма для ввода новой задачи, расположение элементов по горизонтали с промежутком. */
+
+/* .new-todo-input — поле ввода новой задачи с отступами, бордером и анимацией фокуса. */
+
+/* .add-button — стиль для кнопки добавления: синий фон, скругления, анимация при наведении. */
+
+/* .todo-list — список задач без стандартных маркеров и отступов. */
+
+/* .todo-item — отдельная задача: паддинги, скругления, тень, анимация наведения, курсор указателя. */
+
+/* .todo-item.completed — стиль выполненной задачи: зачёркнутый текст, цвет и фон светло-синие. */
+
+/* .no-todos — сообщение, если задач нет — серый цвет и курсив. */
